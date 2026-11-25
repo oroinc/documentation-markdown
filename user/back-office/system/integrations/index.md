@@ -47,5 +47,7 @@ Check the following integrations that can be enabled/disabled and configured in 
 * [Activepieces Integration](activepieces-integration.md#user-guide-integrations-activepieces)
 * Embedded Forms
   * [Embedded Forms](embedded-forms/index.md#admin-embedded-forms)
+* Headless Applications
+  * [Headless Applications](headless-applications.md#back-office-integrations-headless-applications)
 * Webhooks
   * [Webhooks](webhooks.md#back-office-integrations-webhooks)
