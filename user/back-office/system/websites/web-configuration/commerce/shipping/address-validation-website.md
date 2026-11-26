@@ -40,7 +40,7 @@ To enable the address validation feature per specific website:
    ![Website-level address validation configuration settings](user/img/system/config_commerce/shipping/address-validation-default-website.png)
 4. Under the **General** section, select a shipping service whose databases will be used to verify the entered shipping or billing addresses in real-time (clear the *Use Organization* checkbox to configure the settings per website).
 5. Save the settings for additional options to appear.
-6. Under the **Storefront** section, select the places where address validation should be triggered in the storefront, such as under **My Account > Address Book** menu when adding or modifying a billing or shipping address, or during checkout. By default, the system validates only shipping addresses.
+6. Under the **Storefront** section, select the places where address validation should be triggered in the storefront, such as under **My Account > Address Book** menu when adding or modifying a billing or shipping address, during checkout, or on the request for quote page when adding or selecting a shipping address for the RFQ. By default, the system validates only shipping addresses.
    ![Global address validation configuration with additional storefront options](user/img/system/config_commerce/shipping/address-validation-storefront-global.png)
 
 <!-- fa-bars = fa-navicon -->
