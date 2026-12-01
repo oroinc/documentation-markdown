@@ -28,12 +28,12 @@ The scope manager is a service that provides an interface for collecting the sco
 ```php
 // Find an existing scope or return null
 $scope = $scopeManager->find(ProductVisibility::getScopeType(), [
-    ScopeCriteriaProvider::WEBSITE => $website,
+    ScopeWebsiteCriteriaProvider::WEBSITE => $website,
 ]);
 
 // Find an existing scope or create a new one
 $scope = $scopeManager->findOrCreate(ProductVisibility::getScopeType(), [
-    ScopeCriteriaProvider::WEBSITE => $website,
+    ScopeWebsiteCriteriaProvider::WEBSITE => $website,
 ]);
 ```
 
@@ -291,7 +291,7 @@ In the bundle’s *service.yml* file, we add:
 
 ```yaml
 oro_website.website_scope_criteria_provider:
-    class: Oro\Bundle\WebsiteBundle\Provider\ScopeCriteriaProvider
+    class: Oro\Bundle\WebsiteBundle\Provider\ScopeWebsiteCriteriaProvider
     tags:
         - { name: oro_scope.provider, scopeType: web_content, priority: 100 }
 ```
