@@ -139,6 +139,10 @@ In the System Capabilities section, the following capabilities are available:
   This capability does not influence a user’s ability to edit their own password from the **My User** page.
 
   ![image](user/img/system/user_management/manage_passwords.png)
+* **Manage Service Accounts** — Enables a user to select or clear the
+  **Service account** checkbox when creating or editing back-office users.
+  The corresponding **Create** or **Edit** permission for the **User**
+  entity is also required.
 * **Share Data View** — Enables a user to [share and unshare the grid views](../../../getting-started/navigation/record-tables.md#doc-grids-actions-grid-views-share) that they have configured.
   ![image](user/img/system/user_management/grid_share.png)![image](user/img/system/user_management/grid_unshare.png)
 * **Update User Profile** — Enables a user to update their own profile regardless of which permission for the **Edit** action on the **User** entity the user’s role includes. That is, when the **Update User Profile** capability is included in the user’s role, even if the role has *None* selected for the **Edit** action on the **User** entity, the user will be able to update their profile.
