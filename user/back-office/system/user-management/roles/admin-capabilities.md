@@ -154,6 +154,10 @@ These permissions take effect only when an administrator has [enabled Integratio
   This capability does not control a user’s ability to edit their own password from the **My User** page.
 
   ![image](user/img/system/user_management/manage_passwords.png)
+* **Manage Service Accounts** — Enables a user to select or clear the
+  **Service account** checkbox when creating or editing back-office users.
+  The corresponding **Create** or **Edit** permission for the **User**
+  entity is also required.
 * **Price Calculation Details** — Enables a user to access the Price Calculation Details menu under Sales to understand how prices for a particular product are created, what the current prices are for a given customer and website, and what the prices will be for a specific date.
   ![Illustration of the permission that enables Pricing Debug Menu](user/img/sales/prices-debug/prices-debug-ACL.png)
 * **Share Data View** — Enables a user to [share and unshare the grid views](../../../getting-started/navigation/record-tables.md#doc-grids-actions-grid-views-share) that they have configured.
