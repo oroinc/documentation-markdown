@@ -42,7 +42,7 @@ Debug, info, notice, warning, error, critical, and alert methods have two argume
 4. Every independent component should use its own channel with the *oro_* prefix:
    > ```text
    > tags:
-   >     - { name: monolog.logger, channel: oro_api }
+   >     - { name: monolog.logger, channel: oro_workflow }
    > ```
 
    You can reuse existing channel only to override or extend the existing logger aware service.

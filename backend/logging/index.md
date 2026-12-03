@@ -83,7 +83,7 @@ Debug, info, notice, warning, error, critical, and alert methods have two argume
    > services:
    >     acme.logger_aware_service:
    >         tags:
-   >             - { name: monolog.logger, channel: oro_api }
+   >             - { name: monolog.logger, channel: oro_workflow }
    > ```
 
    > You can reuse an existing channel only to override or extend the existing logger aware service.
