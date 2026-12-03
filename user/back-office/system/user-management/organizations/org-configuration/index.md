@@ -5,97 +5,128 @@
 #### IMPORTANT
 Multi-organization management is only available in the Enterprise edition.
 
+## Configuration Settings at Organization Level
+
 You can configure available system settings on four configuration levels: system (global), organization, website and user.
 
 On organization level, there are a number of options that you can configure specifically for the organization, but which will not affect system-wide configuration or configuration for a particular user.
 
-#### IMPORTANT
+#### NOTE
 Organization-level configuration settings can fall back to system settings. For this, select the **Use System** checkbox next to the selected option. To go back to the default organization-level settings, click **Reset** at the top right.
 
 The following categories of settings are available for system configuration at organization level (follow the links for more information):
 
-* **System Configuration**
-  * General Setup
-    * [Application Settings](general-setup-org/organization-application-settings.md#admin-configuration-application-org)
-    * [Localization](general-setup-org/organization-localization.md#config-guide-localization-organization-localization)
-    * [Display Settings](general-setup-org/organization-display-settings.md#configuration-general-setup-display-settings-organization)
-    * [Email Configuration](general-setup-org/organization-email-settings.md#admin-configuration-email-configuration-organization)
-    * [Currency](general-setup-org/organization-currency.md#admin-configuration-currency-org)
-    * [User Settings](general-setup-org/organization-user-settings.md#admin-configuration-user-settings-org)
-    * [Upload Settings](general-setup-org/organization-upload-settings.md#configuration-guide-system-configuration-general-setup-sysconfig-upload-settings-organization)
-  * Websites
-    * [Routing Settings](general-setup-org/organization-routing.md#organization-config-website-routing)
-    * [Sitemap Settings](general-setup-org/organization-sitemap.md#organization-config-website-sitemap)
-  * Integrations
-    * [Google Settings](general-setup-org/integrations/organization-google.md#organization-google-settings)
-    * [Microsoft Settings](general-setup-org/integrations/organization-microsoft.md#organization-configuration-microsoft)
-    * [CAPTCHA Settings](general-setup-org/integrations/organization-captcha.md#organization-configuration-captcha)
-    * [AI Content Generation](general-setup-org/integrations/organization-ai-settings.md#organization-ai-settings)
-    * [AI Smart Agent](general-setup-org/integrations/organization-ai-agent.md#organization-ai-agent-settings)
-    * [AI Smart Order](general-setup-org/integrations/organization-ai-smart-order.md#organization-ai-smart-order-settings)
-    * [OroIQ](general-setup-org/integrations/organization-oroiq.md#organization-oroiq-settings)
-    * [Integration Flow Designer](general-setup-org/integrations/organization-integration-flow-designer.md#organization-integration-flow-designer-settings)
-* **Commerce**
-  * Guests
-    * [Website Access](commerce/guests/organization-guest-access.md#guest-access-org)
-    * [SEO](commerce/guests/organization-seo.md#sys-conf-commerce-guest-seo-org)
-  * Customer
-    * [Customer Users](commerce/customers/organization-customer-users.md#system-user-mngm-organization-configuration-commerce-customers-customer-users)
-    * [Customer User Login](commerce/customers/organization-customer-user-login.md#system-user-mngm-organization-configuration-commerce-customers-customer-user-login)
-    * [Interactions](commerce/customers/organization-interactions.md#sys-conf-commerce-customer-interactions-organization)
-  * Design
-    * [Theme](commerce/design/organization-theme.md#configuration-commerce-design-theme-theme-settings-organization)
-  * Product
-    * [Product Images](commerce/product/organization-image-preview.md#sys-commerce-product-product-images-image-preview-organization)
-    * [Product Search](commerce/product/organization-product-search.md#sys-users-organization-commerce-products-search)
-    * [Featured Products](commerce/product/organization-featured-products.md#sys-users-organization-commerce-products-featured-products)
-    * [Promotions](commerce/product/organization-new-arrivals.md#sys-users-organization-commerce-products-new-arrivals)
-    * [Configurable Products](commerce/product/organization-configurable-products.md#config-guide-landing-commerce-products-configurable-products-organization)
-    * [Customer Settings](commerce/product/organization-customer-settings.md#sys-users-organization-commerce-products-customer-settings)
-  * Sales
-    * [Quick Order Form](commerce/sales/organization-guest-quick-order.md#user-guide-system-configuration-commerce-sales-quick-order-form-organization)
-    * [Shopping List](commerce/sales/organization-guest-shopping-list.md#user-guide-system-configuration-commerce-sales-shopping-list-per-organization)
-    * [Contacts](commerce/sales/organization-sales-info.md#sys-conf-commerce-sales-contacts-organization)
-    * [Checkout](commerce/sales/organization-guest-checkout.md#user-guide-system-configuration-commerce-sales-organization)
-    * [Request for Quote](commerce/sales/organization-guest-rfq.md#user-guide-system-configuration-commerce-sales-rfq-organization)
-    * [Orders History](commerce/sales/organization-orders-history.md#organization-commerce-configuration-sales-order-history)
-    * [Multi Shipping Options](commerce/sales/organization-multi-shipping.md#user-guide-system-configuration-commerce-sales-multi-shipping-org)
-    * [Quotes](commerce/sales/organization-quote.md#sys-organization-quotes)
-    * [Promotions](commerce/sales/organization-promotions.md#sys-conf-commerce-sales-promotions-organization)
-  * Orders
-    * [Order Automation](commerce/orders/organization-order-automation.md#configuration-commerce-orders-order-automation-organization)
-    * [Order Creation](commerce/orders/organization-order-creation.md#configuration-commerce-orders-order-creation-organization)
-    * [Purchase History](commerce/orders/organization-previously-purchased.md#sys-commerce-orders-previously-purchased-org)
-    * [Order Status Management](commerce/orders/organization-order-status-management.md#sys-commerce-orders-status-management-org)
-    * [External Order Import](commerce/orders/organization-external-order-import.md#configuration-commerce-orders-external-order-import-org)
-  * Search
-    * [Saved Search](commerce/search/organization-saved-search.md#organization-commerce-configuration-saved-search)
-    * [Search Terms](commerce/search/org-search-terms.md#organization-commerce-configuration-search-history)
-  * Taxation
-    * [Tax Calculation (Promotions)](commerce/taxation/tax-calculation.md#user-guide-taxes-org-promotions)
-  * Catalog
-    * [Pricing](commerce/catalog/pricing.md#configuration-guide-commerce-configuration-catalog-pricing-organization)
-    * [Related Items](commerce/catalog/organization-related-products.md#sys-users-organization-commerce-catalog-related-products)
-    * [Filters and Sorters](commerce/catalog/organization-filters-sorters.md#configuration-guide-commerce-configuration-catalog-filters-sorters-organization)
-  * Inventory
-    * [Warehouses](commerce/inventory/organization-warehouses.md#warehouses-organization)
-    * [Product Options](commerce/inventory/organization-product-options.md#sys-conf-commerce-inventory-product-options-organization)
-    * [Limitations](commerce/inventory/organization-limitations.md#inventory-limitations-org)
-    * [Allowed Statuses](commerce/inventory/organization-allowed-statuses.md#inventory-allowed-statuses-org)
-  * Shipping
-    * [Address Validation](commerce/shipping/address-validation-org.md#organization-commerce-configuration-shipping-address-validation)
-  * Contacts
-    * [Seller Info](commerce/contacts/seller-info-org.md#org-commerce-configuration-contacts-seller-info)
-  * Marketplace
-    * [General Marketplace Settings](commerce/marketplace/organization-marketplace-general.md#configuration-commerce-marketplace-seller-organization)
-* **CRM**
-  * Sales Pipeline
-    * [Sales Territories](crm/organization-sales-territories.md#sys-configuration-crm-sales-pipeline-sales-territories-organization)
-    * [Lead](crm/organization-leads.md#leads-organization)
-    * [Opportunities](crm/organization-opportunities.md#opportunities-organization)
+**System Configuration**
+
+| Group         | Settings                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| General Setup | * [Application Settings](general-setup-org/organization-application-settings.md#admin-configuration-application-org)<br/>* [Localization](general-setup-org/organization-localization.md#config-guide-localization-organization-localization)<br/>* [Display Settings](general-setup-org/organization-display-settings.md#configuration-general-setup-display-settings-organization)<br/>* [Email Configuration](general-setup-org/organization-email-settings.md#admin-configuration-email-configuration-organization)<br/>* [Currency](general-setup-org/organization-currency.md#admin-configuration-currency-org)<br/>* [User Settings](general-setup-org/organization-user-settings.md#admin-configuration-user-settings-org)<br/>* [Upload Settings](general-setup-org/organization-upload-settings.md#configuration-guide-system-configuration-general-setup-sysconfig-upload-settings-organization)                                                                    |
+| Websites      | * [Routing Settings](general-setup-org/organization-routing.md#organization-config-website-routing)<br/>* [Sitemap Settings](general-setup-org/organization-sitemap.md#organization-config-website-sitemap)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| Integrations  | * [Google Settings](general-setup-org/integrations/organization-google.md#organization-google-settings)<br/>* [Microsoft Settings](general-setup-org/integrations/organization-microsoft.md#organization-configuration-microsoft)<br/>* [CAPTCHA Settings](general-setup-org/integrations/organization-captcha.md#organization-configuration-captcha)<br/>* [AI Content Generation](general-setup-org/integrations/organization-ai-settings.md#organization-ai-settings)<br/>* [AI Smart Agent](general-setup-org/integrations/organization-ai-agent.md#organization-ai-agent-settings)<br/>* [AI Smart Order](general-setup-org/integrations/organization-ai-smart-order.md#organization-ai-smart-order-settings)<br/>* [OroIQ](general-setup-org/integrations/organization-oroiq.md#organization-oroiq-settings)<br/>* [Integration Flow Designer](general-setup-org/integrations/organization-integration-flow-designer.md#organization-integration-flow-designer-settings) |
+
+**Commerce**
+
+| Group       | Settings                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Guests      | * [Website Access](commerce/guests/organization-guest-access.md#guest-access-org)<br/>* [SEO](commerce/guests/organization-seo.md#sys-conf-commerce-guest-seo-org)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| Customer    | * [Customer Users](commerce/customers/organization-customer-users.md#system-user-mngm-organization-configuration-commerce-customers-customer-users)<br/>* [Customer User Login](commerce/customers/organization-customer-user-login.md#system-user-mngm-organization-configuration-commerce-customers-customer-user-login)<br/>* [Interactions](commerce/customers/organization-interactions.md#sys-conf-commerce-customer-interactions-organization)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Design      | * [Theme](commerce/design/organization-theme.md#configuration-commerce-design-theme-theme-settings-organization)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| Product     | * [Product Images](commerce/product/organization-image-preview.md#sys-commerce-product-product-images-image-preview-organization)<br/>* [Product Search](commerce/product/organization-product-search.md#sys-users-organization-commerce-products-search)<br/>* [Featured Products](commerce/product/organization-featured-products.md#sys-users-organization-commerce-products-featured-products)<br/>* [Promotions](commerce/product/organization-new-arrivals.md#sys-users-organization-commerce-products-new-arrivals)<br/>* [Configurable Products](commerce/product/organization-configurable-products.md#config-guide-landing-commerce-products-configurable-products-organization)<br/>* [Customer Settings](commerce/product/organization-customer-settings.md#sys-users-organization-commerce-products-customer-settings)                                                                                                                                                                                                                                                                                                                            |
+| Sales       | * [Quick Order Form](commerce/sales/organization-guest-quick-order.md#user-guide-system-configuration-commerce-sales-quick-order-form-organization)<br/>* [Shopping List](commerce/sales/organization-guest-shopping-list.md#user-guide-system-configuration-commerce-sales-shopping-list-per-organization)<br/>* [Contacts](commerce/sales/organization-sales-info.md#sys-conf-commerce-sales-contacts-organization)<br/>* [Checkout](commerce/sales/organization-guest-checkout.md#user-guide-system-configuration-commerce-sales-organization)<br/>* [Request for Quote](commerce/sales/organization-guest-rfq.md#user-guide-system-configuration-commerce-sales-rfq-organization)<br/>* [Orders History](commerce/sales/organization-orders-history.md#organization-commerce-configuration-sales-order-history)<br/>* [Multi Shipping Options](commerce/sales/organization-multi-shipping.md#user-guide-system-configuration-commerce-sales-multi-shipping-org)<br/>* [Quotes](commerce/sales/organization-quote.md#sys-organization-quotes)<br/>* [Promotions](commerce/sales/organization-promotions.md#sys-conf-commerce-sales-promotions-organization) |
+| Orders      | * [Order Automation](commerce/orders/organization-order-automation.md#configuration-commerce-orders-order-automation-organization)<br/>* [Order Creation](commerce/orders/organization-order-creation.md#configuration-commerce-orders-order-creation-organization)<br/>* [Purchase History](commerce/orders/organization-previously-purchased.md#sys-commerce-orders-previously-purchased-org)<br/>* [Order Status Management](commerce/orders/organization-order-status-management.md#sys-commerce-orders-status-management-org)<br/>* [External Order Import](commerce/orders/organization-external-order-import.md#configuration-commerce-orders-external-order-import-org)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Search      | * [Saved Search](commerce/search/organization-saved-search.md#organization-commerce-configuration-saved-search)<br/>* [Search Terms](commerce/search/org-search-terms.md#organization-commerce-configuration-search-history)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Taxation    | * [Tax Calculation (Promotions)](commerce/taxation/tax-calculation.md#user-guide-taxes-org-promotions)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Catalog     | * [Pricing](commerce/catalog/pricing.md#configuration-guide-commerce-configuration-catalog-pricing-organization)<br/>* [Related Items](commerce/catalog/organization-related-products.md#sys-users-organization-commerce-catalog-related-products)<br/>* [Filters and Sorters](commerce/catalog/organization-filters-sorters.md#configuration-guide-commerce-configuration-catalog-filters-sorters-organization)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| Inventory   | * [Warehouses](commerce/inventory/organization-warehouses.md#warehouses-organization)<br/>* [Product Options](commerce/inventory/organization-product-options.md#sys-conf-commerce-inventory-product-options-organization)<br/>* [Limitations](commerce/inventory/organization-limitations.md#inventory-limitations-org)<br/>* [Allowed Statuses](commerce/inventory/organization-allowed-statuses.md#inventory-allowed-statuses-org)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Shipping    | * [Address Validation](commerce/shipping/address-validation-org.md#organization-commerce-configuration-shipping-address-validation)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| Contacts    | * [Seller Info](commerce/contacts/seller-info-org.md#org-commerce-configuration-contacts-seller-info)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Marketplace | * [General Marketplace Settings](commerce/marketplace/organization-marketplace-general.md#configuration-commerce-marketplace-seller-organization)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+
+**CRM**
+
+| Group          | Settings                                                                                                                                                                                                                                                                        |
+|----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Sales Pipeline | * [Sales Territories](crm/organization-sales-territories.md#sys-configuration-crm-sales-pipeline-sales-territories-organization)<br/>* [Lead](crm/organization-leads.md#leads-organization)<br/>* [Opportunities](crm/organization-opportunities.md#opportunities-organization) |
+
+<a id="user-guide-organization-configuration-import-export"></a>
+
+## Import and Export of Organization Configuration Settings
+
+Configuration import and export enables you to transfer configuration settings from one Oro application to another. For example, you can configure and test the settings in a staging environment and then apply the same settings in the production environment (and vice versa). This way, you do not have to repeat the changes on every configuration page.
+
+To import or export organization configuration settings, navigate to **System > User Management > Organizations** in the main menu. Hover over the <i class="fa fa-ellipsis-h fa-lg" aria-hidden="true"></i> **More Options** menu to the right of the necessary organization and click <i class="fas fa-cog" aria-hidden="true"></i>. Then click **Import/Export** at the top right.
+
+![The Import/Export button on the organization configuration page](user/img/system/configuration/import-export/org_import_export_button.png)
+
+#### NOTE
+To transfer global configuration settings, see [Global Configuration Settings](../../../configuration/index.md#user-guide-system-configuration-import-export).
+
+<a id="user-guide-organization-configuration-import-export-transfer"></a>
+
+### Transfer Settings to Another Application
+
+The following steps show how to transfer organization configuration settings from a staging environment to a production environment.
+
+**In the staging environment:**
+
+1. Navigate to **System > User Management > Organizations** in the main menu.
+2. Hover over the <i class="fa fa-ellipsis-h fa-lg" aria-hidden="true"></i> **More Options** menu to the right of the necessary organization, click <i class="fas fa-cog" aria-hidden="true"></i>, and then click **Import/Export** at the top right.
+3. In the panel to the left, select the configuration sections you want to transfer. To select all sections, click **Select All**.
+
+   The panel to the right shows which settings of the selected sections are exported and which are not.
+4. Click **Export** at the top right.
+   ![The Import/Export page with a selected configuration section and the Export button](user/img/system/configuration/import-export/import_export_page.png)
+5. When the export is complete, you receive an email. Click **Download** in the email to save the CSV file.
+
+**In the production environment:**
+
+1. Navigate to **System > User Management > Organizations** in the main menu.
+2. Hover over the <i class="fa fa-ellipsis-h fa-lg" aria-hidden="true"></i> **More Options** menu to the right of the necessary organization, click <i class="fas fa-cog" aria-hidden="true"></i>, and then click **Import/Export** at the top right.
+3. Click **Import file**.
+4. In the **Import** dialog, click **Choose File** and select the downloaded file.
+   ![The Import dialog with the selected configuration file](user/img/system/configuration/import-export/import_dialog.png)
+5. Click **Validate** to check the file without applying it. You receive an email with the validation results.
+6. If the validation is successful, click **Import file**. You receive an email when the import is complete.
+7. On the configuration page, set the values of the settings that are not transferred. For the list of these settings, see [What Is Not Transferred](#user-guide-organization-configuration-import-export-not-transferred).
+
+<a id="user-guide-organization-configuration-import-export-not-transferred"></a>
+
+### What Is Not Transferred
+
+The following settings are not exported or imported:
+
+* Passwords, keys, and other sensitive data
+* Settings specific to an environment, such as the application URL and SMTP connection settings
+* Settings of disabled features
+
+The **Import/Export** page lists the sensitive and environment-specific settings of the selected sections, so you know what to configure manually.
+
+### How the Import Works
+
+* The import updates only the settings in the file. All other settings remain unchanged.
+* Settings that refer to records, such as the default email owner or a price list, are matched by the record name. These records must exist in the target application.
+* If a setting cannot be applied, for example, because the record it refers to is missing, the import skips this setting and applies the rest. The email includes a link to the error log that explains each skipped setting.
+
+### Required Permissions
+
+To import or export organization configuration settings, you need the following permissions:
+
+* The permission to edit organizations.
+* For export — The **Export Entity Records** [capability](../../roles/admin-capabilities.md#admin-capabilities).
+* For import — The **Import Entity Records** [capability](../../roles/admin-capabilities.md#admin-capabilities).
 
 **Related Topics**
+
+* [Global Configuration Settings](../../../configuration/index.md#mc-system-configuration)
+* [Import and Export of Global Configuration Settings](../../../configuration/index.md#user-guide-system-configuration-import-export)
+* [Data Import Concept Guide](../../../../../concept-guides/administration/data-import/index.md#concept-guide-data-import)
 
 * [System Configuration](general-setup-org/index.md)
 * [Commerce](commerce/index.md)
 * [CRM](crm/index.md)
+
+<!-- fa-bars = fa-navicon -->
+<!-- Ic Tiles is used as Set As Default in saved views, and as tiles in display layout options -->
+<!-- IcPencil refers to Rename in Commerce and Inline Editing in CRM -->
+<!-- Check mark in the square. -->
+<!-- SortDesc is also used as drop-down arrow -->

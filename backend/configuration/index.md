@@ -15,6 +15,7 @@
   * [Access Control Lists](yaml/acls.md)
   * [Access Control List Categories](yaml/acl-categories.md)
   * [Assets](yaml/assets.md)
+  * [Configuration Import/Export Fields](yaml/config-importexport-fields.md)
   * [Dashboards](yaml/dashboards.md)
   * [Datagrids](yaml/datagrids.md)
   * [Entity Configuration](yaml/entity-config.md)

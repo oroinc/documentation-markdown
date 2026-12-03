@@ -6,6 +6,7 @@
 * [Access Control Lists](acls.md)
 * [Access Control List Categories](acl-categories.md)
 * [Assets](assets.md)
+* [Configuration Import/Export Fields](config-importexport-fields.md)
 * [Dashboards](dashboards.md)
 * [Datagrids](datagrids.md)
 * [Entity Configuration](entity-config.md)

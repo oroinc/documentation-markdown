@@ -181,6 +181,22 @@ If the [Externally Stored Files](../../../../bundles/platform/AttachmentBundle/a
 #### NOTE
 Pay attention that URLs to files or images exported from the ACL protected fields are not publicly accessible and cannot be used for import as is.
 
+<a id="concept-guide-data-import-configuration-settings"></a>
+
+## Import and Export of Configuration Settings
+
+In addition to entity records, you can import and export configuration settings. This option enables you to transfer settings from one Oro application to another, for example, from a staging environment to a production environment.
+
+Configuration import and export applies to the [global configuration settings](../../../back-office/system/configuration/index.md#mc-system-configuration) and the [organization configuration settings](../../../back-office/system/user-management/organizations/org-configuration/index.md#doc-organization-configuration). You export the selected configuration sections to a CSV file in the source application and import this file in the target application.
+
+Configuration settings import differs from the import of entity records in the following ways:
+
+* The import updates only the settings listed in the file. All other settings remain unchanged.
+* Settings that refer to records, such as the default email owner, are transferred by the record name, not by its ID.
+* Settings that contain sensitive data, such as passwords, are not exported or imported.
+
+For more information, see [Import and Export of Global Configuration Settings](../../../back-office/system/configuration/index.md#user-guide-system-configuration-import-export) and [Import and Export of Organization Configuration Settings](../../../back-office/system/user-management/organizations/org-configuration/index.md#user-guide-organization-configuration-import-export).
+
 **Related Topics**
 
 * [Import Product Attributes](../../../back-office/products/product-attributes/import-product-attributes.md#import-product-attributes)
@@ -201,3 +217,5 @@ Pay attention that URLs to files or images exported from the ACL protected field
 * [Import Accounts](../../../back-office/customers/accounts/import.md#mc-customers-accounts-import)
 * [Import Contacts](../../../back-office/customers/contacts/import-contacts.md#import-contacts)
 * [Import External Orders in JSON Format](../../../back-office/sales/orders/external-orders-import.md#user-guide-sales-orders-external-orders-import)
+* [Import and Export of Global Configuration Settings](../../../back-office/system/configuration/index.md#user-guide-system-configuration-import-export)
+* [Import and Export of Organization Configuration Settings](../../../back-office/system/user-management/organizations/org-configuration/index.md#user-guide-organization-configuration-import-export)
