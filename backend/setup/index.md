@@ -70,6 +70,7 @@
                      <ul class="guideline_\_list">
                                   <li><a class="reference internal" href="upgrade-to-new-version/">Upgrade Application</a></li>
                                   <li><a class="reference internal" href="deploy-the-update/">Deploy Changes</a></li>
+                                  <li><a class="reference internal" href="service-credentials-rotation/">Rotate Service Credentials</a></li>
                      </ul>
             </li>
             <li>
