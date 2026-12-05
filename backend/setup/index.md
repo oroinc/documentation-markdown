@@ -71,6 +71,7 @@
                                   <li><a class="reference internal" href="upgrade-source-code/">Upgrade Source Code</a></li>
                                   <li><a class="reference internal" href="upgrade-to-new-version/">Upgrade Application</a></li>
                                   <li><a class="reference internal" href="deploy-the-update/">Deploy Changes</a></li>
+                                  <li><a class="reference internal" href="service-credentials-rotation/">Rotate Service Credentials</a></li>
                      </ul>
             </li>
             <li>
