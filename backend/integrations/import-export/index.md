@@ -13,6 +13,7 @@ To learn more about import and export capabilities and how to use them, please s
 * [Import and Export Entities](import-export.md)
 * [Events](events.md)
 * [Extend Entities to Support Bulk Import and Export](customize-import-export.md)
+* [Role Import and Export](role-import-export.md)
 * [Accelerate Import](accelerate-import.md)
 * [Postponing Rows](rows-postponing.md)
 * [Import Custom Format File Via Batch API](import-with-custom-format-via-batch-api.md)

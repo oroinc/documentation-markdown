@@ -217,5 +217,6 @@ For more information, see [Import and Export of Global Configuration Settings](.
 * [Import Accounts](../../../back-office/customers/accounts/import.md#mc-customers-accounts-import)
 * [Import Contacts](../../../back-office/customers/contacts/import-contacts.md#import-contacts)
 * [Import External Orders in JSON Format](../../../back-office/sales/orders/external-orders-import.md#user-guide-sales-orders-external-orders-import)
+* [Import and Export Roles](../../../back-office/system/user-management/roles/import-export-roles.md#user-guide-user-management-permissions-roles-import-export)
 * [Import and Export of Global Configuration Settings](../../../back-office/system/configuration/index.md#user-guide-system-configuration-import-export)
 * [Import and Export of Organization Configuration Settings](../../../back-office/system/user-management/organizations/org-configuration/index.md#user-guide-organization-configuration-import-export)

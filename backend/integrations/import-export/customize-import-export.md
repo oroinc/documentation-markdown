@@ -1,3 +1,5 @@
+<a id="import-export-customization"></a>
+
 # Extend Entities to Support Bulk Import and Export
 
 Import/export capabilities in Oro applications are available for most critical features where the daily operations generate high data load. Bulk import is recommended when manual one-by-one entry is not efficient.
