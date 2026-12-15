@@ -43,6 +43,7 @@ The **allowed options in the theme configuration** file are the following:
 | groups            | Group name or names for<br/>which it is applicable. Use<br/>`commerce` group for an<br/>OroCommerce application                             | no         | no         |
 | logo              | The logo is displayed<br/>in the UI.                                                                                                        | no         | no         |
 | logo_small        | The small logo is displayed<br/>on small screens in the UI<br/>and also in a burger menu.                                                   | no         | no         |
+| logo_high_res     | The high-resolution logo is<br/>displayed in the print<br/>version of documents, such<br/>as order and invoice PDF<br/>files.               | no         | no         |
 | rtl_support       | Defines whether Theme<br/>supports RTL and additional<br/>\*.rtl.cssfiles<br/>have to be build                                              | no         | no         |
 | icon              | The icon is displayed<br/>in the UI.                                                                                                        | no         | no         |
 | favicons_path     | The path to favicons                                                                                                                        | no         | no         |
