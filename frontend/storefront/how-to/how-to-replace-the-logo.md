@@ -74,6 +74,7 @@ This tutorial is suitable for both cases: when you have created your own custom 
    > + favicons_path: bundles/orodemotheme/demo/favicons/
    > logo: bundles/orofrontend/default/images/logo/demob2b-logo.svg
    > logo_small: bundles/orofrontend/default/images/logo/demob2b-logo-small.svg
+   > logo_high_res: bundles/orofrontend/images/oro-commerce-logo.svg
    > rtl_support: true
    > svg_icons_support: true
    > ```
@@ -95,6 +96,7 @@ This tutorial is suitable for both cases: when you have created your own custom 
    > ```yaml
    > logo: '@AcmeDemoBundle/Resources/public/default/logo/logo.svg'
    > logo_small: '@AcmeDemoBundle/Resources/public/default/logo/small_logo.svg'
+   > logo_high_res: '@AcmeDemoBundle/Resources/public/default/logo/high_res_logo.svg'
    > ```
 
    > or
@@ -102,6 +104,7 @@ This tutorial is suitable for both cases: when you have created your own custom 
    > ```yaml
    > logo: 'bundles/{your_theme_id}/images/logo/logo.svg'
    > logo_small: 'bundles/{your_theme_id}/images/logo/small_logo.svg'
+   > logo_high_res: 'bundles/{your_theme_id}/images/logo/high_res_logo.svg'
    > ```
 
 #### BUSINESS TIP

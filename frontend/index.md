@@ -20,6 +20,8 @@ All the themes use the same [Javascript Architecture](javascript/index.md#dev-do
 
 [Right to Left UI Support](rtl-support.md#frontend-rtl-support) guides you on how to enable “Right to Left” text direction UI.
 
+[Accessibility](accessibility/index.md#frontend-accessibility) explains how to build storefront components that screen reader users can perceive and operate, for example, how to announce dynamic changes with ARIA live regions.
+
 #### BUSINESS TIP
 # Business Tip
 
