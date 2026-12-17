@@ -50,6 +50,7 @@ Find more information about Web API in the following topics:
 * [Enabling an API Feature](enabling-api-feature.md)
 * [API Sandbox](sandbox.md)
 * [Authentication](authentication/index.md)
+* [Storefront API](storefront-api.md)
 * [Checkout API](checkout-api.md)
 * [Available HTTP Methods](http-methods.md)
 * [HTTP Header Specifics](http-header-specifics.md)

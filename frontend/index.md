@@ -4,23 +4,27 @@
 
 # Frontend Developer Guide
 
-This documentation provides instruction on how to customize OroPlatform-based applications look and feel with themes.
+This guide explains how to customize and extend the built-in storefront and the back-office UI of OroCommerce with the OroCommerce theme and layout system, Twig templates, stylesheets, and JavaScript.
 
-There are two types of themes:
+This guide is intended for frontend developers who customize the built-in storefront and the back-office UI.
 
-> - [Storefront themes](storefront/index.md#dev-doc-frontend-storefront) used for OroCommerce storefront
-> - [Back-Office themes](back-office/index.md#dev-doc-frontend-back-office-theming) used for Oro application back-office
+This guide assumes familiarity with Twig, SCSS, and JavaScript, and with basic OroCommerce concepts, such as bundles, products, customers, and orders.
 
-#### HINT
-Back-office themes cannot be used in the storefront and vice-versa.
+#### NOTE
+For information about building a headless storefront as a separate application with the Storefront API, see the [Headless Storefront Developer Guide](../headless-storefront/index.md#dev-doc-headless-storefront). To compare the built-in and headless storefront approaches, see [Choosing a Storefront Approach](choosing-a-storefront-approach.md#dev-doc-choosing-storefront-approach).
 
-[Storefront Design: Style Guide](storefront-style-guide/index.md#frontend-storefront-design) guides you on how to create and customize OroCommerce storefront theme using Figma.
+The guide has the following sections:
 
-All the themes use the same [Javascript Architecture](javascript/index.md#dev-doc-frontend-javascript) except for the way the JS modules are registered.
+* [Storefront Design: Style Guide](storefront-style-guide/index.md#frontend-storefront-design) — Explore the Figma design resources for creating and customizing storefront user interfaces.
+* [Storefront Customization](storefront/index.md#dev-doc-frontend-storefront) — Customize and extend the built-in storefront with themes, layout updates, Twig templates, stylesheets, and JavaScript.
+* [JavaScript Architecture](javascript/index.md#dev-doc-frontend-javascript) — Learn how JavaScript modules and components are organized in the built-in storefront and the back-office UI.
+* [Back-Office Customization](back-office/index.md#dev-doc-frontend-back-office-theming) — Customize the appearance and behavior of the back-office UI.
+* [PNPM Package Manager](pnpm-package-manager.md#frontend-pnpm-package-manager) — Manage the JavaScript dependencies of the application with PNPM.
+* [Right-to-Left UI Support](rtl-support.md#frontend-rtl-support) — Enable and develop user interfaces for languages written from right to left (RTL).
+* [Accessibility](accessibility/index.md#frontend-accessibility) — Make storefront components and interactions accessible to users of assistive technologies.
+* [Incompatibilities in 7.0 LTS](frontend-incompatibility/index.md) — Update existing customizations for the frontend changes in OroCommerce 7.0.
 
-[Right to Left UI Support](rtl-support.md#frontend-rtl-support) guides you on how to enable “Right to Left” text direction UI.
-
-[Accessibility](accessibility/index.md#frontend-accessibility) explains how to build storefront components that screen reader users can perceive and operate, for example, how to announce dynamic changes with ARIA live regions.
+To start with the built-in storefront, see the storefront [Quick Start](storefront/quick-start.md#dev-doc-frontend-layouts-quick-start).
 
 #### BUSINESS TIP
 # Business Tip
