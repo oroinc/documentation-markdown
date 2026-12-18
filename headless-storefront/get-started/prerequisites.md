@@ -56,31 +56,38 @@ To run the Nuxt reference storefront, install the following tools:
 
 Other Node.js versions are not supported. The sample storefront application lists the supported versions in the `engines` field of its `package.json` file. To check the installed versions, run `node --version` and `pnpm --version`.
 
-Java 11 or later is needed only to generate a project-specific SDK from the OpenAPI specification of your OroCommerce application. For details, see [Connect to a Customized OroCommerce Application](../how-to/connect-to-customized-orocommerce.md#dev-doc-headless-storefront-how-to-connect-to-customized-orocommerce).
+Java 11 or later is needed only to generate a project-specific SDK from the OpenAPI specification of your OroCommerce application (see [Generating a Project-Specific SDK](../sdk/extending.md#dev-doc-headless-storefront-sdk-extending)).
 
 <a id="dev-doc-headless-storefront-get-started-prerequisites-registry"></a>
 
 ## Access to the Oro Package Registry
 
-The headless storefront packages are distributed through two registries:
+The headless storefront packages, under the `@oroinc` and `@oroinc-enterprise` scopes, are distributed through the Oro package registry, which requires an access key.
 
-* the packages under the `@oroinc` scope, such as `@oroinc/commerce-ui` and `@oroinc/validation`, are in the public npm registry;
-* the packages under the `@oroinc-enterprise` scope, such as `@oroinc-enterprise/storefront-json-api-sdk` and `@oroinc-enterprise/nuxt-storefront`, are in the Oro package registry, which requires an access key.
+Map both scopes to the Oro package registry in the `.npmrc` file of your project:
 
-To install the `@oroinc-enterprise` packages, map the scope to the Oro package registry in the `.npmrc` file of your project, and read the access key from an environment variable:
-
+*.npmrc*
 ```ini
+@oroinc:registry=https://packages.oro.cloud/npm/npm-vetted/
 @oroinc-enterprise:registry=https://packages.oro.cloud/npm/npm-vetted/
+```
+
+Put the access key into the user configuration file of npm and pnpm, `.npmrc` in your home directory, and read the key from an environment variable:
+
+*~/.npmrc*
+```ini
 //packages.oro.cloud/npm/:_authToken=${ORO_NPM_TOKEN}
 ```
 
-pnpm replaces `${ORO_NPM_TOKEN}` with the value of the environment variable. Set the variable before you run `pnpm install`, and replace `<ORO_PACKAGE_REGISTRY_KEY>` with your access key:
+npm and pnpm replace `${ORO_NPM_TOKEN}` with the value of the environment variable. Set the variable before you run `npm` or `pnpm` commands, and replace `<ORO_PACKAGE_REGISTRY_KEY>` with your access key:
 
 ```bash
 export ORO_NPM_TOKEN="<ORO_PACKAGE_REGISTRY_KEY>"
 ```
 
+Do not put the access key line into the `.npmrc` file of your project. pnpm 10.34.2 and later 10.x versions, and pnpm 11.5.3 and later, ignore access keys in this file, also when they are read from an environment variable, so the installation fails with the `ERR_PNPM_FETCH_401` error (see the “Environment variables in auth settings” section of the [pnpm .npmrc documentation](https://pnpm.io/npmrc)).
+
 #### IMPORTANT
-Keep the access key private. Do not write it into the `.npmrc` file, and do not commit it to version control.
+Keep the access key private, and do not commit it to version control.
 
 <!-- Frontend -->

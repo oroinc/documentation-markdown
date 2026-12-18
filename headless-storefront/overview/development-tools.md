@@ -17,7 +17,7 @@ The diagram shows the packages and their dependencies. Besides the Storefront AP
 
 The [Storefront JavaScript SDK](../sdk/index.md#dev-doc-headless-storefront-sdk) is written in TypeScript. It provides a typed client for the Storefront API and utility functions for common storefront development tasks, such as grouping product prices and building category paths.
 
-The API client is generated from the OpenAPI specification of the Storefront API. If your OroCommerce application exposes additional API resources or extends the existing ones, you can generate a project-specific SDK from the OpenAPI specification of your application. The project-specific SDK includes the generated API client and a copy of the SDK utilities. It replaces the packaged SDK in your application.
+The API client is generated from the OpenAPI specification of the Storefront API. The SDK package has only the API classes of the resources used by the Nuxt reference storefront. For other or custom API resources, you can generate a project-specific SDK from the OpenAPI specification of your OroCommerce application. The project-specific SDK includes the generated API client and a copy of the SDK utilities. It replaces the packaged SDK in your application.
 
 | Package                                      | Description                                                                                    |
 |----------------------------------------------|------------------------------------------------------------------------------------------------|
@@ -66,7 +66,7 @@ The packages of the SDK, the UI component library, the validation library, and t
 
 ## Package Availability
 
-The packages under the `@oroinc` scope are distributed through the public npm registry. The packages under the `@oroinc-enterprise` scope are distributed through the Oro package registry, which requires authorized access. For the registry configuration, see [Prerequisites](../get-started/prerequisites.md#dev-doc-headless-storefront-get-started-prerequisites).
+The packages under the `@oroinc` and `@oroinc-enterprise` scopes are distributed through the Oro package registry, which requires authorized access. For the registry configuration, see [Prerequisites](../get-started/prerequisites.md#dev-doc-headless-storefront-get-started-prerequisites).
 
 ## OroCommerce Compatibility
 

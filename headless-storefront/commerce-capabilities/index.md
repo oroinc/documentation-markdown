@@ -8,6 +8,9 @@ This section describes how a headless storefront implements the commerce feature
 
 For each feature, the pages describe the Storefront API resources and their access rules, how the Nuxt reference storefront implements the feature, and how to implement it with the SDK. Where they apply, the pages also describe the embedded or delegated pages, the customization, the limitations, and the common errors. The reference storefront shows some features as embedded pages, such as the customer account pages, although the Storefront API has resources for them.
 
+#### NOTE
+The examples import the API classes from the SDK package, `@oroinc-enterprise/storefront-json-api-sdk`. The SDK package has only the API classes of the resources used by the Nuxt reference storefront. For other resources, such as orders, customers, addresses, and inventory levels, generate a project-specific SDK with these resources, and import the API classes from it (see [Generating a Project-Specific SDK](../sdk/extending.md#dev-doc-headless-storefront-sdk-extending)).
+
 * [Product Catalog, Search, and Navigation](catalog-search-navigation.md#dev-doc-headless-storefront-commerce-capabilities-catalog-search-navigation) — Get product data, build product listings and search with filters and sorting, and build the navigation of the storefront.
 * [Pricing and Inventory](pricing-and-inventory.md#dev-doc-headless-storefront-commerce-capabilities-pricing-and-inventory) — Show product prices, price tiers by quantity, minimal prices, inventory statuses, and inventory quantities.
 * [Customer Account Management](customer-accounts.md#dev-doc-headless-storefront-commerce-capabilities-customer-accounts) — Work with the profile of a customer user, the customer users and roles of a customer, and the address books, with the Storefront API or embedded pages.

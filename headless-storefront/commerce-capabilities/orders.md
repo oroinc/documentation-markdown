@@ -52,7 +52,7 @@ The links inside the order pages use OroCommerce paths. The storefront router op
 
 ### Order History and Order Details
 
-Send the requests from the storefront server with the access token of the customer user. The following example loads the latest orders and one order with its line items and addresses:
+Send the requests from the storefront server with the access token of the customer user. Use a project-specific SDK generated with the `orders` resource (see [Generating a Project-Specific SDK](../sdk/extending.md#dev-doc-headless-storefront-sdk-extending)). The following example loads the latest orders and one order with its line items and addresses:
 
 ```typescript
 import {

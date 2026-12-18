@@ -4,12 +4,10 @@
 
 # Installation
 
-The UI component library is distributed as two npm packages:
+The UI component library is distributed as two npm packages through the Oro package registry (see [Access to the Oro Package Registry](../get-started/prerequisites.md#dev-doc-headless-storefront-get-started-prerequisites-registry)):
 
-| Package                               | Registry                                                                                                                                                        |
-|---------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `@oroinc/commerce-ui`                 | Public npm registry                                                                                                                                             |
-| `@oroinc-enterprise/commerce-ui-nuxt` | Oro package registry (see [Access to the Oro Package Registry](../get-started/prerequisites.md#dev-doc-headless-storefront-get-started-prerequisites-registry)) |
+* `@oroinc/commerce-ui`;
+* `@oroinc-enterprise/commerce-ui-nuxt`.
 
 ## Requirements
 
