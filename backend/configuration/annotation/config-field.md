@@ -225,7 +225,7 @@ Settings of [entity merge](../../entities/entity-merge.md#dev-entities-merge).
 * **render_date_type** *string* - a type of date formatting, one of the format type constants. Possible values: NONE, FULL, LONG, MEDIUM, SHORT.
 * **render_time_type** *string* - a type of time formatting, one of the format type constants. Possible values: NONE, FULL, LONG, MEDIUM, SHORT.
 * **render_datetime_pattern** *string* - a date/time pattern. Example: ‘m/d/Y’.
-* **autoescape** — controls escaping of the value when rendered in the Merge table. Use ‘false’ to disable escaping for the field (i.e., RichText) or set the Twig ‘escape’ method to enable: ‘html’ (or true), ‘html_attr’, ‘css’, ‘js’, ‘url’.
+* **autoescape** — controls escaping of the value when rendered in the Merge table. Use ‘false’ for a field that holds HTML (i.e., RichText): the value is rendered as sanitized HTML. Any other value escapes the value as HTML.
 * **immutable** *boolean* - is used to prohibit changing the merge association state (regardless of whether it is enabled or not) for the entity. If TRUE, then the current state cannot be changed.
 
 #### `multicurrency`
