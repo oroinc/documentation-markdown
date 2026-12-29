@@ -763,6 +763,10 @@ oro_customer:
         ttl:                  86400
     invitation:
         ttl:                  86400
+    confirmation:
+
+        # The lifetime of the customer user registration confirmation token, in seconds.
+        ttl:                  86400
     visitor_session:
         cookie_secure:        auto # One of true; false; "auto"
         cookie_httponly:      true
