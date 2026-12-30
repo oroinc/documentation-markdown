@@ -20,7 +20,7 @@ To import a bulk of records:
 8. Click **Cancel** to decline the import.
 
 #### IMPORTANT
-Interactive status messages inform about the import progress, and once the import is complete, the changes are reflected in the list upon refresh. An email message with the import status is also delivered to your mailbox.
+Interactive status messages inform about the import progress, and once the import is complete, the changes are reflected in the list upon refresh. An email message with the import status is also delivered to your mailbox. By default, only the user who ran the import can open its error log. For more information, see [Access to Import and Export Results](export.md#export-records-access-to-results).
 
 Follow the on-screen guidance for any additional actions. For example, select one option for the inventory template: a) inventory statuses only or b) detailed inventory levels.
 

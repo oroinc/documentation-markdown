@@ -6,6 +6,9 @@
 
 # Accept an Invitation to the Storefront
 
+#### NOTE
+Customer user invitations are available as of OroCommerce version 6.1.12.
+
 When a customer user or an administrator invites you to join their customer account, you receive an invitation email. Use the link in this email to create your account in the storefront. You do not need to sign up or wait for a confirmation email.
 
 #### NOTE

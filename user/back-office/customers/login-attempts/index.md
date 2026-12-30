@@ -18,6 +18,16 @@ The administrator can also open this list directly from the customer user view p
 In this case, the data in the datagrid will be filtered by this customer user:
 
 ![Filtered Customer User Login Attempts](user/img/customers/login_attempts/filtered_login_attempts.png)
+
+## View Login Attempts Made Through Impersonation
+
+#### NOTE
+Information about the back-office user who impersonates a customer user is available in the Enterprise edition as of OroCommerce version 6.1.12.
+
+When a back-office user [logs in to the storefront as a customer user](../customer-users/index.md#user-guide-customers-customer-user-impersonate), the list shows **Impersonated by** and the name of the back-office user below the name of the customer user. As a result, you can distinguish these logins from the logins of the customer user.
+
+To view the logins of a specific back-office user, use the **Impersonated by** filter.
+
 <!-- fa-bars = fa-navicon -->
 <!-- Ic Tiles is used as Set As Default in saved views, and as tiles in display layout options -->
 <!-- IcPencil refers to Rename in Commerce and Inline Editing in CRM -->

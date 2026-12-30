@@ -42,6 +42,7 @@ The following categories of settings are available for system configuration at o
     * [SEO](commerce/guests/organization-seo.md#sys-conf-commerce-guest-seo-org)
   * Customer
     * [Customer Users](commerce/customers/organization-customer-users.md#system-user-mngm-organization-configuration-commerce-customers-customer-users)
+    * [Customer User Login](commerce/customers/organization-customer-user-login.md#system-user-mngm-organization-configuration-commerce-customers-customer-user-login)
     * [Interactions](commerce/customers/organization-interactions.md#sys-conf-commerce-customer-interactions-organization)
   * Design
     * [Theme](commerce/design/organization-theme.md#configuration-commerce-design-theme-theme-settings-organization)

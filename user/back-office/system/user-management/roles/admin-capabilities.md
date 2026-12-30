@@ -118,7 +118,7 @@ In the System Capabilities section, the following capabilities are available:
 ### Integration Flows
 
 #### NOTE
-This feature is available in the OroCommerce Enterprise Edition.
+Integration Flow Designer is available in the Enterprise edition as of OroCommerce version 6.1.12.
 
 * **My Integrations** — Allows the user to open Activepieces flows page bound to their own account.
 * **System Flows** — Allows the user to open the **System Flows** page with the shared Activepieces flows.

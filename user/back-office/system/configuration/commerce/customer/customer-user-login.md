@@ -2,6 +2,9 @@
 
 # Configure Global Customer User Login Settings
 
+#### NOTE
+Customer User Login settings can be configured globally and [per organization](../../../user-management/organizations/org-configuration/commerce/customers/organization-customer-user-login.md#system-user-mngm-organization-configuration-commerce-customers-customer-user-login). The **Show SSO Sign-In on OAuth Login Page** option can also be configured [per website](../../../websites/web-configuration/commerce/customers/website-customer-user-login.md#system-website-configuration-commerce-customers-customer-user-login).
+
 To apply customer user login-related options in your Oro application instance:
 
 1. Navigate to **System > Configuration** in the main menu.
@@ -10,15 +13,13 @@ To apply customer user login-related options in your Oro application instance:
 
 ## Configure Customer User Login Form
 
-#### NOTE
-This feature is available as of OroCommerce version 6.1.8.
+In the **Customer User Login Form** section, configure the following options:
 
-In the Customer User Login Form section, configure the ability for a customer user to sign in with a username and password.
+* **Enable Username/Password Login** (available as of OroCommerce version 6.1.8) — When this option is enabled, customer users can sign in with a username and password, and all features related to passwords will be available. If you disable this option, password login will be turned off for all customer users. Consequently, all password-related features will also become unavailable.
 
-* **Enable Username/Password Login** — When this option is enabled, customer users can sign in with a username and password, and all features related to passwords will be available. If you disable this option, password login will be turned off for all customer users. Consequently, all password-related features will also become unavailable.
-
-#### IMPORTANT
-Before disabling this option, make sure that at least one external authentication method (such as Single Sign-On) is properly set up.
+  #### IMPORTANT
+  Before disabling this option, make sure that at least one external authentication method (such as Single Sign-On) is properly set up.
+* **Show SSO Sign-In on OAuth Login Page** (available in the Enterprise edition as of OroCommerce version 6.1.12) — When this option is enabled, the storefront OAuth2 login page shows the same single sign-on (SSO) buttons as the regular storefront login page. The option is disabled by default.
 
 ## Configure Login Attempts
 

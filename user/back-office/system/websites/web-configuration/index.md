@@ -41,6 +41,7 @@ More information about the options available for each of the two categories is a
 * **Commerce Configuration**
   * Customer
     * [Customer Users](commerce/customers/website-customer-users.md#system-website-configuration-commerce-customers-customer-users)
+    * [Customer User Login](commerce/customers/website-customer-user-login.md#system-website-configuration-commerce-customers-customer-user-login)
     * [Interactions](commerce/customers/website-interactions.md#system-website-configuration-commerce-customers-interactions)
   * [Guests](../../../../concept-guides/administration/guests/index.md#sys-conf-commerce-guest)
     * [Website Access](commerce/guests/website-guest-access.md#sys-conf-commerce-guest-access-website)

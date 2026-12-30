@@ -24,7 +24,7 @@ For faster navigation between the configuration menu sections, use [Quick Search
    * **Approved Domains** — Specify the email domains whose customer users the system registers automatically. Registration and single sign-on (SSO) requests from these domains are approved without manual review. Requests from all other domains are blocked.
    * **Default Roles** — Select the customer user roles that the system assigns to every newly provisioned customer user.
 2. In the **Customer User Invitations** section, clear the **Use Customer Group** checkbox and configure the following option:
-   * **Enable Customer User Invitations** — Enables/disables [customer user invitations](../../../../customer-users/invitations.md#user-guide-customers-customer-user-invitations) for the customer in the back-office and the storefront. When invitations are disabled, the invitation pages and actions are hidden. Enabled by default.
+   * **Enable Customer User Invitations** (available as of OroCommerce version 6.1.12) — Enables/disables [customer user invitations](../../../../customer-users/invitations.md#user-guide-customers-customer-user-invitations) for the customer in the back-office and the storefront. When invitations are disabled, the invitation pages and actions are hidden. Disabled by default.
 3. Click **Save Settings**.
 
 **Related Topics**

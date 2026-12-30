@@ -31,25 +31,18 @@ To change the default customer user configuration settings for an organization:
 
 <a id="organization-user-impersonation"></a>
 1. In the **Login as Customer User** section (available in the Enterprise edition), you can enable user impersonation for a specific organization. User impersonation allows back-office users with the **Login as Customer User** [role capability](../../../../roles/admin-capabilities.md#admin-capabilities) to access and operate the OroCommerce storefront as if they were logged in as a specific customer user.
-2. In the **Login Attempts** section, configure the following options:
-   * **Enable Failed Logins Limit** — Defines whether a user can be locked out when the max number of login attempts is reached.
-   * **Max Login Attempts** — The number of attempts within the login failure lockout interval that a user has to authenticate before they are locked out.
-   * **Login Failure Lockout Interval** — The time in minutes in which failed login attempts are counted. If one failed login attempt is followed by the second failed attempt within this lockout interval, the failed login count starts. The user will be locked out if they reach the maximum number of failed login attempts. Set zero (0) to count failed login attempts globally.
-   * **Account Lockout Time** — The time in minutes that indicates how long the user has before they are locked out of the system if they reach the maximum number of failed login attempts. Set zero (0) to disable automatic unlock.
-3. In the **Login Redirect** section, configure the following option:
+2. In the **Login Redirect** section, configure the following option:
    * **Do Not Leave Checkout** — Enable this option to redirect a user back to the checkout page after a successful login. This overrides the *Redirect After Login* setting on the [website configuration level](../../../../../websites/web-configuration/commerce/customers/website-customer-users.md#system-website-configuration-commerce-customers-customer-users) that may specify a different target page.
-4. In the **Cookies Banner** section, enable a cookie consent banner. A cookie consent banner is the cookie warning that pops up on websites when a user visits the site for the first time.
+3. In the **Cookies Banner** section, enable a cookie consent banner. A cookie consent banner is the cookie warning that pops up on websites when a user visits the site for the first time.
+   ![Cookie banner section](user/img/system/user_management/org_configuration/customers/cookie-banner-organization.png)
 
-> ![Cookie banner section](user/img/system/user_management/org_configuration/customers/cookie-banner-organization.png)
+   To configure cookie consent banner on the organization level, take the following steps:
+   * **Show Banner** — Select the checkbox to display the cookie consent banner to the website’s visitor.
+   * **Cookies Banner Text** — Provide the message of the cookie banner. To edit the text for a specific language, click the language button and edit the text for the needed language.
+   * **Landing Page** — Select the landing page with cookie policy of the application, if any. This landing page will be highlighted as a link on the banner. To translate the landing page title to the specific language, click the language button and edit the title as required.
+4. In the **Customer User Invitations** section, configure the following option:
 
-> To configure cookie consent banner on the organization level, take the following steps:
-
-> * **Show Banner** — Select the checkbox to display the cookie consent banner to the website’s visitor.
-> * **Cookies Banner Text** — Provide the message of the cookie banner. To edit the text for a specific language, click the language button and edit the text for the needed language.
-> * **Landing Page** — Select the landing page with cookie policy of the application, if any. This landing page will be highlighted as a link on the banner. To translate the landing page title to the specific language, click the language button and edit the title as required.
-1. In the **Customer User Invitations** section, configure the following option:
-
-> * **Enable Customer User Invitations** — Enables/disables [customer user invitations](../../../../../../customers/customer-users/invitations.md#user-guide-customers-customer-user-invitations) in the back-office and the storefront. When invitations are disabled, the invitation pages and actions are hidden. Enabled by default. You can configure this option [globally](../../../../../configuration/commerce/customer/global-customer-users.md#sys-config-configuration-commerce-customers-customer-users) and per organization, [website](../../../../../websites/web-configuration/commerce/customers/website-customer-users.md#system-website-configuration-commerce-customers-customer-users), [customer group](../../../../../../customers/customer-groups/customer-group-configuration/commerce/customer/index.md#user-guide-customer-groups-customer-users-settings), and [customer](../../../../../../customers/customers/customer-configuration/commerce/customer/index.md#user-guide-customers-customer-users-settings). A setting configured at a more specific level overrides the inherited setting.
+> * **Enable Customer User Invitations** (available as of OroCommerce version 6.1.12) — Enables/disables [customer user invitations](../../../../../../customers/customer-users/invitations.md#user-guide-customers-customer-user-invitations) in the back-office and the storefront. When invitations are disabled, the invitation pages and actions are hidden. Disabled by default. You can configure this option [globally](../../../../../configuration/commerce/customer/global-customer-users.md#sys-config-configuration-commerce-customers-customer-users) and per organization, [website](../../../../../websites/web-configuration/commerce/customers/website-customer-users.md#system-website-configuration-commerce-customers-customer-users), [customer group](../../../../../../customers/customer-groups/customer-group-configuration/commerce/customer/index.md#user-guide-customer-groups-customer-users-settings), and [customer](../../../../../../customers/customers/customer-configuration/commerce/customer/index.md#user-guide-customers-customer-users-settings). A setting configured at a more specific level overrides the inherited setting.
 1. Click **Save Settings**.
 
 <!-- fa-bars = fa-navicon -->
