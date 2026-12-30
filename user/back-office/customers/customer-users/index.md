@@ -14,7 +14,7 @@ In the main menu, navigate to **Customers > Customer Users** for customer manage
 In the Customer Users section, you can:
 
 * View, edit, and create new customer users.
-* [Invite people to create their own customer user profiles](invitations.md#user-guide-customers-customer-user-invitations).
+* [Invite people to create their own customer user profiles](invitations.md#user-guide-customers-customer-user-invitations) (available as of OroCommerce version 7.0.6).
 * Select their roles in OroCommerce to define their level of permissions and access to the actions and data in the OroCommerce storefront.
 * Manage customer user information (name, birthday, billing and shipping address, phone number, etc).
 * View requests for quotes, quotes, sales orders, and shopping lists created by the customer user.
@@ -116,6 +116,8 @@ Click <i class="fas fa-user-secret" aria-hidden="true"></i> **Log in as a User**
 ![Impersonating a customer user from the customer user view page](user/img/system/user_management/user-impersonation-button.png)
 
 The storefront session in impersonation mode opens in a new browser tab.
+
+The name of the back-office user who impersonates the customer user is displayed in [Data Audit](../../system/data-audit/index.md#user-guide-data-audit) and in [Customer User Login Attempts](../login-attempts/index.md#user-guide-customers-customer-login-attempts) (available as of OroCommerce version 7.0.6).
 
 ![Impersonation mode in the storefront](user/img/customers/customer_user_roles/impersonation-mode.png)
 

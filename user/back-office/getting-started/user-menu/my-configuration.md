@@ -77,7 +77,7 @@ In the Display section, you can configure the following display options:
 6. In the **Sidebar Settings** section, enable or disable the left and/or right sidebar to keep your sticky notes and task lists:
    * **Enable Left Sidebar** — Select **Yes** to enable the user to see and use the left sidebar.
    * **Enable Right Sidebar** — Select **Yes** to enable the user to see and use the right sidebar.
-7. In the **AI Smart Brief** section, configure the setting:
+7. In the **AI Smart Brief** section (available in the Enterprise edition as of OroCommerce version 7.0.6), configure the setting:
    * **Expand by Default** — Select this checkbox to open the [AI Smart Brief](../../../concept-guides/ai/smart-brief.md#concept-guide-ai-smart-brief) block expanded on customer and request for quote view pages. When you expand or collapse the block, it keeps that state for the record until the facts of the record change. The section is shown only when AI Smart Brief is enabled.
 8. In the **Reports Settings** section, configure the following settings:
    * **Display SQL In Reports And Segments** — Select this checkbox to enable the user to review the SQL request sent to the system for a report or a segment. This way, users can check if a report has been developed correctly.

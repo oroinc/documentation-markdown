@@ -26,7 +26,7 @@ JIT provisioning of customer users is available as of OroCommerce version 7.0.3.
 
 1. In the **Customer User Invitations** section, clear the **Use Customer Group** checkbox and configure the following option:
 
-* **Enable Customer User Invitations** — Enables/disables [customer user invitations](../../../../customer-users/invitations.md#user-guide-customers-customer-user-invitations) for the customer in the back-office and the storefront. When invitations are disabled, the invitation pages and actions are hidden. Enabled by default.
+* **Enable Customer User Invitations** (available as of OroCommerce version 7.0.6) — Enables/disables [customer user invitations](../../../../customer-users/invitations.md#user-guide-customers-customer-user-invitations) for the customer in the back-office and the storefront. When invitations are disabled, the invitation pages and actions are hidden. Disabled by default.
 
 1. Click **Save Settings**.
 

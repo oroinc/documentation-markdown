@@ -13,7 +13,7 @@ To configure customer user settings per customer group:
    #### NOTE
    For faster navigation between the configuration menu sections, use [Quick Search](../../../../../system/configuration/quick-search.md#user-guide-system-configuration-quick-search).
 4. In the **Customer User Invitations** section, clear the **Use Website** checkbox and configure the following option:
-   * **Enable Customer User Invitations** — Enables/disables [customer user invitations](../../../../customer-users/invitations.md#user-guide-customers-customer-user-invitations) for the customers in the group in the back-office and the storefront. When invitations are disabled, the invitation pages and actions are hidden. Enabled by default.
+   * **Enable Customer User Invitations** (available as of OroCommerce version 7.0.6) — Enables/disables [customer user invitations](../../../../customer-users/invitations.md#user-guide-customers-customer-user-invitations) for the customers in the group in the back-office and the storefront. When invitations are disabled, the invitation pages and actions are hidden. Disabled by default.
 5. Click **Save Settings**.
 
 **Related Topics**
