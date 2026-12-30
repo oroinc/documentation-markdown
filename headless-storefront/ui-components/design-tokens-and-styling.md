@@ -53,13 +53,13 @@ The package publishes its SCSS files under `@oroinc/commerce-ui/scss/`. The main
 | `scss/index`                 | Loads `theme`, `font-face`, `base`, `utils`, and `directives`                                                                                                                                          |
 | `scss/config`                | Forwards the configurable SCSS variables, functions, and mixins: breakpoints, design token variables, `spacing()`, `z()`, `font-weight()`, the media query functions and mixins, and the named screens |
 | `scss/components`            | Forwards the stylesheet of each component with a prefix, for example, `button-styles`                                                                                                                  |
-| `scss/components/<name>/...` | The stylesheet of one component, for example, `scss/components/button`                                                                                                                                 |
+| `scss/components/<name>/...` | The stylesheet of one component, for example, `scss/components/button/index`                                                                                                                           |
 | `scss/mixins/...`            | Mixins, for example, `layer`, `media-query`, `reduced-motion`, and `visually-hidden`                                                                                                                   |
 
 A component stylesheet does not output CSS until you include its `styles` mixin:
 
 ```scss
-@use '@oroinc/commerce-ui/scss/components/button' as button;
+@use '@oroinc/commerce-ui/scss/components/button/index' as button;
 
 @include button.styles;
 ```
@@ -203,7 +203,7 @@ For the configuration in a Vue 3 application without Nuxt, see [Framework Integr
 Each component stylesheet has its own variables with the `!default` flag. Configure them when you include the stylesheet:
 
 ```scss
-@use '@oroinc/commerce-ui/scss/components/button' as button with (
+@use '@oroinc/commerce-ui/scss/components/button/index' as button with (
     $btn-rounded-border-radius: 4px,
     $btn-sizes-default-min-height: 40px
 );

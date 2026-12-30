@@ -19,7 +19,7 @@ When you add `@oroinc-enterprise/commerce-ui-nuxt` to the `modules` option of `n
 * installs the library configuration with the icon and placeholder paths under the `baseURL` of the application, and with `NuxtLink` as the link component;
 * serves the `oro-svg-icons` and `oro-placeholders` directories of the library as public assets at `/oro-svg-icons` and `/oro-placeholders`;
 * loads the project SCSS configuration file before every SCSS compilation (see [Configure the SCSS Variables](design-tokens-and-styling.md#dev-doc-headless-storefront-ui-components-design-tokens-and-styling-scss-config));
-* adds the library to the `build.transpile` option of Nuxt and excludes it from the Vite dependency optimization, because the library publishes source files.
+* adds both library packages to the `build.transpile` option of Nuxt and excludes them from the Vite dependency optimization, because they publish source files.
 
 ### Module Options
 
@@ -60,7 +60,7 @@ The `toast` option accepts the following settings:
 | `ariaLabel`      | `Notifications`                                                                              |
 | `closeAriaLabel` | `Close notification`                                                                         |
 
-The module passes the options to the browser in the `oroUiConfig` key of the public runtime configuration. A value in `runtimeConfig.public.oroUiConfig` takes precedence over the module option with the same name. The option type is `UIConfig`, exported from `@oroinc/commerce-ui`.
+The module passes the options to the browser in the `oroUiConfig` key of the public runtime configuration. A value in `runtimeConfig.public.oroUiConfig` takes precedence over the module option with the same name. The option type is `UIConfig`, exported from `@oroinc/commerce-ui-vue/types`.
 
 ### Toast Messages
 
@@ -87,7 +87,7 @@ The Nuxt reference storefront renders `<OroToast>` in its `app.vue` file and pas
 
 The library works in a Vue 3 application without Nuxt. The build of the application must compile the Vue single-file components, the TypeScript files, and the SCSS files of the library. The Storybook and the tests of the library use Vite, `@vitejs/plugin-vue`, and `sass`.
 
-In a Vite application, exclude the library from the dependency optimization, as the Nuxt module does:
+In a Vite application, exclude both library packages from the dependency optimization, as the Nuxt module does:
 
 *vite.config.ts*
 ```ts
@@ -97,7 +97,7 @@ import vue from '@vitejs/plugin-vue';
 export default defineConfig({
     plugins: [vue()],
     optimizeDeps: {
-        exclude: ['@oroinc/commerce-ui'],
+        exclude: ['@oroinc/commerce-ui', '@oroinc/commerce-ui-vue'],
     },
 });
 ```
@@ -111,8 +111,8 @@ Set up the library in the entry file of the application:
 ```ts
 import { createApp } from 'vue';
 import { createRouter, createWebHistory } from 'vue-router';
-import { createOroUI, toastPlugin, vPlacement, vScrollShadow, vTooltip } from '@oroinc/commerce-ui';
-import '@oroinc/commerce-ui/scss/index';
+import { createOroUI, toastPlugin, vPlacement, vScrollShadow, vTooltip } from '@oroinc/commerce-ui-vue';
+import '@oroinc/commerce-ui-vue/scss/index';
 import App from './App.vue';
 import routes from './routes';
 
@@ -141,11 +141,11 @@ The setup has the following parts:
 
 `createOroUI` provides the configuration to the application instance. So with server-side rendering, the application instance of each request has its own configuration.
 
-Import the components from `@oroinc/commerce-ui`:
+Import the components from `@oroinc/commerce-ui-vue`:
 
 ```html
 <script setup lang="ts">
-import { Button } from '@oroinc/commerce-ui';
+import { Button } from '@oroinc/commerce-ui-vue';
 </script>
 
 <template>
@@ -157,10 +157,16 @@ import { Button } from '@oroinc/commerce-ui';
 
 Your application must serve the following files of the library:
 
-* the `oro-svg-icons` and `oro-placeholders` directories from the `dist` directory of the package, at the URLs set in `iconsPath` and `placeholdersPath`;
-* the font file from the `dist/fonts` directory of the package, at the `/fonts/Plus_Jakarta_Sans/PlusJakartaSans-variable.woff2` URL. The `scss/index` stylesheet loads `scss/font-face`, which uses this URL (see [Design Tokens and Styling](design-tokens-and-styling.md#dev-doc-headless-storefront-ui-components-design-tokens-and-styling)).
+* the `oro-svg-icons` and `oro-placeholders` directories from the `dist` directory of the `@oroinc/commerce-ui` package, at the URLs set in `iconsPath` and `placeholdersPath`;
+* the font file from the `dist/fonts` directory of the same package, at the `/fonts/Plus_Jakarta_Sans/PlusJakartaSans-variable.woff2` URL. The `scss/index` stylesheet loads `scss/font-face`, which uses this URL (see [Design Tokens and Styling](design-tokens-and-styling.md#dev-doc-headless-storefront-ui-components-design-tokens-and-styling)).
 
 For example, the `vite-plugin-static-copy` plugin can copy the `oro-svg-icons`, `oro-placeholders`, and `fonts` directories from `node_modules/@oroinc/commerce-ui/dist` to the root of the build output.
+
+With pnpm, the `node_modules` directory of your application contains only the packages that your application declares. To copy the files, add `@oroinc/commerce-ui` of the same version as `@oroinc/commerce-ui-vue`:
+
+```bash
+pnpm add -D @oroinc/commerce-ui
+```
 
 ### Apply the Project SCSS Configuration
 
@@ -193,7 +199,7 @@ export default defineConfig({
         },
     },
     optimizeDeps: {
-        exclude: ['@oroinc/commerce-ui'],
+        exclude: ['@oroinc/commerce-ui', '@oroinc/commerce-ui-vue'],
     },
 });
 ```
@@ -204,17 +210,9 @@ The function skips the configuration file itself. Without this check, Sass stops
 
 ## Other Frameworks
 
-A storefront built with another framework, such as React or Svelte, can use the framework-agnostic foundation of the library:
+A storefront built with another framework, such as React or Svelte, can use the framework-agnostic foundation of the library, the `@oroinc/commerce-ui` package. For its styles, design tokens, types, helper functions, and assets, see [Entry Points](installation.md#dev-doc-headless-storefront-ui-components-installation-entry-points) in Installation. Do not install `@oroinc/commerce-ui-vue` in such a storefront, because this package imports Vue.
 
-* the compiled stylesheet `@oroinc/commerce-ui/styles.css`, or the SCSS files under `@oroinc/commerce-ui/scss/`;
-* the design tokens from `@oroinc/commerce-ui/tokens.json`, or the `tokens` object from `@oroinc/commerce-ui/core`;
-* the TypeScript types from `@oroinc/commerce-ui/types`;
-* the helper functions from `@oroinc/commerce-ui/core`, for example, the focusable element helpers, the placement calculations, and the quantity value calculations;
-* the icon sprite and the placeholder images.
-
-The `types` and `core` entry points do not import Vue. The `@oroinc/commerce-ui` entry point and the component files import Vue, so do not use them in a storefront without Vue.
-
-The library does not have components for other frameworks. The component styles target the class names rendered by the Vue components, for example, `btn`, `btn--outlined`, and `btn--size-small`. To use these styles, the components of your storefront must render the same markup and class names. The Vue component files under `@oroinc/commerce-ui/components/` show this markup.
+The library does not have components for other frameworks. The component styles target the class names rendered by the Vue components, for example, `btn`, `btn--outlined`, and `btn--size-small`. To use these styles, the components of your storefront must render the same markup and class names. The Vue component files under `@oroinc/commerce-ui-vue/components/` show this markup.
 
 For a storefront built without the Nuxt reference storefront, see [Integrate the SDK and UI Components](../build-your-own/integrate-sdk-and-components.md#dev-doc-headless-storefront-build-your-own-integrate-sdk-and-components).
 

@@ -1,104 +1,51 @@
 <a id="orocloud-errors"></a>
 
-#### IMPORTANT
-You are viewing the upcoming documentation for OroCloud, scheduled for release later in 2025. For accurate and up-to-date information, please refer only to the documentation of <a href="https://doc.oroinc.com/cloud/" target="_blank">the latest LTS version</a>.
-
 # Error Processing and Log Monitoring
 
-Troubleshooting performance issues is not always straightforward, as many things can affect application performance, but proper monitoring practice prevents bugs from heavily impacting your production. We, therefore, recommend using <a href="https://cloud.google.com/docs/" target="_blank">Google Cloud Platform</a> <a href="https://console.cloud.google.com/errors" target="_blank">Error Reporting</a> and <a href="https://cloud.google.com/logging/docs/view/overview" target="_blank">Logs Explorer</a> tools to identify slow application requests, analyze the root cause of the issues, and set up notifications for potential errors. These tools can help you build a powerful error-processing flow to keep quality standards high and minimize the number of errors that may slip into your production environment.
+Troubleshooting performance issues is not always straightforward, as many things can affect application performance, but a good monitoring practice keeps bugs from heavily affecting your production environment.
 
-![Error Reporting and Logging in GCP menu panel](cloud/img/gcp/gcp-menu.png)
+OroCloud collects logs from every service of your application environment and sends them to **OCI Logging**, part of Oracle Cloud Infrastructure (OCI) Observability & Management. Oro provides you with access to these logs in the OCI Console, where you can search and filter them, identify slow requests, analyze the root cause of issues, and follow errors in your application. If your team prefers to work in its own tools, Oro can instead integrate your environment’s logs with your SIEM or logging platform.
 
-## Error Handling
+## Log Access
 
-Google Cloud’s Error Reporting enables you to identify and understand your application errors by aggregating and displaying errors produced in your running cloud services.
+You can work with your environment’s logs in two ways: directly in OCI Logging, or in your own SIEM or logging platform.
 
-![GCP console displaying all errors](cloud/img/gcp/gcp-console.png)
+### Logs in OCI Logging
 
-Review the list below to learn what helpful error reporting features are available for monitoring your application:
+The logs of each OroCloud environment are stored in OCI Logging, grouped in log groups. With access to them, you sign in to the OCI Console and open **Observability & Management > Logging** to:
 
-* <a href="https://cloud.google.com/error-reporting/docs/managing-errors" target="_blank">View</a>
+* Search the logs of one or several environments on the **Logging Search** page.
+* Filter log entries by log, host, severity, text and time range.
+* Write custom queries in the advanced search mode, using the OCI Logging query language.
+* Visualize query results over time, and save searches you run often.
 
-  You can view your errors on the Error Reporting page of your GCP Console, which displays a list of all errors in the order of frequency. Errors with the same root cause are grouped together. The error reporting list provides the following information for all reported errors:
-  * Resolution status
-  * Occurrences
-  * Users
-  * Error
-  * Seen in
-  * First seen
-  * Last seen
-  * Response code
+Logs are indexed as they arrive, so new entries can be searched shortly after they are written. For a full description of the search features, see <a href="https://docs.oracle.com/en-us/iaas/Content/Logging/Concepts/searchinglogs.htm" target="_blank">Logging Search</a> in the OCI documentation.
 
-  For more information, refer to <a href="https://cloud.google.com/error-reporting/docs/viewing-errors" target="_blank">Viewing Errors</a> and <a href="https://cloud.google.com/error-reporting/docs/grouping-errors" target="_blank">How Errors are Grouped</a> documentation on Google’s website.
-* <a href="https://cloud.google.com/error-reporting/docs/notifications" target="_blank">Set Up Notifications</a>
+### Integration with Your SIEM or Logging Platform
 
-  When monitoring errors in production, it is essential to know where and when the problem occurred in your instance. A good rule of thumb is to set up alerts to receive notifications when an error occurs in your project, or when errors become too frequent and exceed their normal limit.
-  ![Turn on error notifications in GCP](cloud/img/gcp/enable-notifications.png)
-* <a href="https://cloud.google.com/error-reporting/docs/managing-errors" target="_blank">Change Resolution Statuses</a>
+If your team analyzes logs in its own tools, Oro can integrate your environment’s logs with your SIEM or logging platform. Logs are delivered from OCI as structured records over an encrypted connection, so you can search them, correlate them with other sources and set up alerts in the platform you already use.
 
-  You can manage all your errors and filter them by status. There are 4 error resolution statuses:
-  * **Open** — The initial state of all error groups.
-  * **Acknowledged** — Errors in this state are being processed to determine the line of action.
-  * **Resolved** — When you resolve an error group, it is considered fixed and not expected to occur again. An error that was resolved but occurred again returns to the console in status **Open**.
-  * **Muted** — Errors with status **Muted** do not appear in the error list.
-* <a href="https://cloud.google.com/error-reporting/docs/managing-errors#linking-issues" target="_blank">Link Error Groups to Issues</a>
+### Request Access
 
-  You can link error groups to issues created to tackle them in a 3rd party application (e.g., Jira). Look out for the *bug report icon* next to the *Response Column* of each respective error group row in the list.
-* <a href="https://cloud.google.com/error-reporting/docs/viewing-errors#filtering" target="_blank">Filter by Errors</a>
+To request access to logs in OCI, or integration with your SIEM or logging platform, create a request in the [Oro Customer Portal](../support.md#cloud-support) and include:
 
-  You can filter, sort, and restrict errors displayed in the error reporting list by using either text matching or filtering by resolution status.
+* The environments to include (for example, production and staging).
+* For OCI access: the people who need access and their email addresses.
+* For integration: the platform you use and its log intake endpoint. Share any credentials or tokens only through the secure channel Oro Support provides, not in the ticket text.
+* A technical contact for setup and testing.
 
-  For example, you can view errors from specific logs under **All Services**, as illustrated below:
-  > ![View errors in specific logs](cloud/img/gcp/all-services.png)
+Oro Support sets up the access or integration and confirms when it is ready. To change or revoke access, or to stop an integration, create a new request.
 
-## Log Monitoring
+## Log Types
 
-Collecting and processing logs are essential when troubleshooting errors. OroCloud uses the <a href="https://cloud.google.com/logging/docs/view/overview" target="_blank">Logs Explorer</a> service to collect logs from all system components of the application environment, and all logs are available via the <a href="https://cloud.google.com/cloud-console/" target="_blank">GCP console</a>. Logs are grouped per host and type.
+Logs are grouped per host and type. OroCloud sends standard system logs for each service and application-specific logs to OCI Logging. To work with them efficiently, it helps to understand the [OroCloud deployment architecture](../architecture/index.md#cloud-architecture).
 
-A number of logs are available from the GCP - standard component system logs, and application-specific. Application-specific logs are *app prod* and *consumer*; other logs are responsible for aggregating component-specific errors, like *naxsi-error* or *nginx-error*. However, understanding of the OroCloud deployment architecture is essential to work with the provided information efficiently.
+The exact set of log types depends on the components of your environment and defined during the implementation of logging access.
 
-#### NOTE
-To maintain optimal log volume and minimize unnecessary data, we recommend setting channels and log levels to `ERROR` during regular operations. This ensures that environments log only information related to potential issues and errors.
+## Work with Logs
 
-To prevent resource exhaustion from excessive log volume, we have introduced daily thresholds. Beyond 1 GB, non-critical application logs (`INFO`, `NOTICE`, and `DEBUG`) are dropped. Past 2 GB, higher-severity logs are sampled at a 1:10 ratio, and at 3 GB, all logging is temporarily suspended. In Production, any dropped logs are safely archived in an storage bucket for long-term retention and manual recovery.
+On the **Logging Search** page in the OCI Console, select the log group of your environment and filter the logs by their source, severity, time and host. The same steps apply in your SIEM or logging platform if you use an integration.
 
-### Working with Logs
+### Follow Application Errors
 
-A typical setup has two application (app) hosts that handle all web traffic of the application. Use the host selector to choose a specific host:
-
-![Host selector](cloud/img/gcp/webserver-logs.png)
-
-Application hosts have *php-fpm* access logs and *php-fpm slow* logs configured. These types of logs enable us to identify slow requests and access the trace of the request. Request execution time (exectime), URI (request_uri) and process identifier (pid) are logged in *php-fpm access* logs. Al requests with execution time over 5 seconds are logged as warnings:
-
-![fpm access log](cloud/img/gcp/fpm-access.png)
-
-PID of the request can be used to find a trace in *php-fpm slow* logs and identify the root cause of slowness:
-
-![fpm access and fpm slow logs selected](cloud/img/gcp/fpm-access-slow.png)
-
-DB slow logs are part of PostgreSQL host logging and are available in *pgsql* host logs:
-
-![pgsql log](cloud/img/gcp/pgsql-log.png)
-
-#### HINT
-You can filter all logs by their source, level, time, and host.
-
-For more information on logging, refer to Google’s <a href="https://cloud.google.com/logging/docs/view/overview" target="_blank">Logs Explorer</a> documentation.
-
-### Adding Fields to Log Summary Line
-
-Log summary lines may contain a considerable amount of information but not all of it may be the information you look for most regularly. Adding custom fields to log summary lines enables you to see the necessary information highlighted in blue at the beginning of each line, whenever these fields are available for your log entries.
-
-Below is an example of adding a *request_time* field to a log entry table summary lines. The **Add field to summary line** option is displayed once you click on the required field within the JSON representation in an expanded log entry.
-
-![Adding request_time custom field to summary lines](cloud/img/gcp/request-time.png)
-
-Once the field is added, it becomes available in the table:
-
-![request_time custom field displayed in summary lines](cloud/img/gcp/request-time-in-grid.png)
-
-You can add as many custom fields as necessary, and also edit or remove them from the **Viewing Options** menu at the top right of the log viewer.
-
-![Modify custom fields in Viewing Options](cloud/img/gcp/modify-custom-fields.png)![Modify custom fields form](cloud/img/gcp/edit-custom-fields-form.png)
-
-For more information on working with custom fields, refer to Google’s <a href="https://cloud.google.com/logging/docs/view/overview#custom-fields" target="_blank">Custom Fields</a> documentation.
+To follow errors in your application, filter corresponding logs by the `ERROR` and `CRITICAL` levels. Group the results by message to see which errors occur most often and when they started, and save the search so your team can rerun it.

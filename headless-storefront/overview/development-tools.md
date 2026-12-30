@@ -30,10 +30,11 @@ The [UI component library](../ui-components/index.md#dev-doc-headless-storefront
 
 The framework-agnostic foundation includes TypeScript types, SCSS styles, and design tokens. Storefronts built with other frameworks can also use the foundation. The Vue 3 components include buttons, dialogs, galleries, carousels, pagination controls, grids, search components, and breadcrumbs.
 
-| Package                               | Description                                                                  |
-|---------------------------------------|------------------------------------------------------------------------------|
-| `@oroinc/commerce-ui`                 | Framework-agnostic design resources and Vue 3 UI components                  |
-| `@oroinc-enterprise/commerce-ui-nuxt` | Nuxt module that integrates the UI component library into a Nuxt application |
+| Package                               | Description                                                                             |
+|---------------------------------------|-----------------------------------------------------------------------------------------|
+| `@oroinc/commerce-ui`                 | Framework-agnostic design resources: types, helper functions, styles, and design tokens |
+| `@oroinc/commerce-ui-vue`             | Vue 3 UI components, composables, and directives                                        |
+| `@oroinc-enterprise/commerce-ui-nuxt` | Nuxt module that integrates the UI component library into a Nuxt application            |
 
 <a id="dev-doc-headless-storefront-overview-development-tools-validation-library"></a>
 

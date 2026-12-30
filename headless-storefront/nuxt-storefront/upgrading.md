@@ -10,7 +10,7 @@ To upgrade your storefront application, update the reference storefront layer an
 
 The following headless storefront packages are released together under one version number, and depend on each other with exact versions:
 
-* `@oroinc/validation` and `@oroinc/commerce-ui`;
+* `@oroinc/validation`, `@oroinc/commerce-ui`, and `@oroinc/commerce-ui-vue`;
 * `@oroinc-enterprise/commerce-ui-nuxt`;
 * `@oroinc-enterprise/json-api-sdk-generator` and `@oroinc-enterprise/storefront-json-api-sdk`;
 * `@oroinc-enterprise/nuxt-lighthouse`;
@@ -27,7 +27,7 @@ The `package.json` file of the sample storefront application sets the exact vers
         "nuxt": "4.6.1",
         "vue": "3.5.44",
         "vue-router": "5.4.0",
-        "@oroinc/commerce-ui": "0.1.1",
+        "@oroinc/commerce-ui-vue": "0.1.1",
         "@oroinc-enterprise/commerce-ui-nuxt": "0.1.1",
         "@oroinc-enterprise/nuxt-storefront": "0.1.1",
         "@oroinc-enterprise/storefront-json-api-sdk": "0.1.1",
